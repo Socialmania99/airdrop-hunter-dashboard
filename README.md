@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⬡ Airdrop Hunter Dashboard v2.0
 
 > A production-ready Web3 airdrop tracking dashboard with portfolio analytics,
@@ -324,3 +325,6 @@ MIT — Personal use only. Do not redistribute without attribution.
 <div align="center">
   Built with ⬡ by Airdrop Hunter
 </div>
+=======
+# airdrop-hunter-dashboard
+>>>>>>> d329c3919ea236246c8e78eba17d00a738c0b450
