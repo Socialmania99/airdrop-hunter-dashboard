@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ⬡ Airdrop Hunter Dashboard v2.0
 
 > A production-ready Web3 airdrop tracking dashboard with portfolio analytics,
