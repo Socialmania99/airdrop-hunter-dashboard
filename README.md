@@ -1,4 +1,4 @@
-# ⬡ Airdrop Hunter Dashboard v2.0
+# Airdrop Hunter Dashboard v2.0
 
 > A production-ready Web3 airdrop tracking dashboard with portfolio analytics,
 > historical calendar, and password-protected access.
@@ -324,5 +324,3 @@ MIT — Personal use only. Do not redistribute without attribution.
 <div align="center">
   Built with ❤️ by Socialmania99
 </div>
-=======
-# airdrop-hunter-dashboard
