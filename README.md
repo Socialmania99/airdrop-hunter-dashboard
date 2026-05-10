@@ -322,8 +322,7 @@ MIT — Personal use only. Do not redistribute without attribution.
 ---
 
 <div align="center">
-  Built with ⬡ by Airdrop Hunter
+  Built with ❤️ by Socialmania99
 </div>
 =======
 # airdrop-hunter-dashboard
->>>>>>> d329c3919ea236246c8e78eba17d00a738c0b450
